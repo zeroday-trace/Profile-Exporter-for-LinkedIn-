@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Profile Exporter for LinkedIn™</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --blue: #0057b8;
+    --blue-dark: #0a2540;
+    --text: #1a1a2e;
+    --muted: #5a6478;
+    --border: #e2e8f0;
+    --bg: #f8fafc;
+    --white: #ffffff;
+  }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+
+  /* Header */
+  .header { background: linear-gradient(135deg, var(--blue-dark) 0%, #0b3d91 100%); padding: 48px 24px 40px; text-align: center; }
+  .header-logo { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 20px; }
+  .logo-icon { width: 40px; height: 40px; background: #00a0dc; border-radius: 9px; display: flex; align-items: center; justify-content: center; }
+  .header h1 { font-size: clamp(22px, 4vw, 32px); font-weight: 800; color: white; letter-spacing: -0.5px; }
+  .header p { color: rgba(255,255,255,0.6); font-size: 15px; margin-top: 6px; }
+  .badge { display: inline-block; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); color: rgba(255,255,255,0.8); font-size: 12px; padding: 4px 12px; border-radius: 20px; margin-top: 14px; }
+
+  /* Nav tabs */
+  .nav { background: var(--white); border-bottom: 1px solid var(--border); display: flex; justify-content: center; gap: 0; sticky: top; }
+  .nav a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500; padding: 14px 20px; border-bottom: 2px solid transparent; transition: color 0.15s, border-color 0.15s; }
+  .nav a:hover { color: var(--blue); border-bottom-color: var(--blue); }
+
+  /* Content */
+  .container { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
+
+  .section { background: var(--white); border-radius: 12px; border: 1px solid var(--border); padding: 28px 32px; margin-bottom: 20px; }
+  .section-icon { font-size: 24px; margin-bottom: 10px; display: block; }
+  .section h2 { font-size: 17px; font-weight: 700; color: var(--text); margin-bottom: 10px; }
+  .section p, .section li { font-size: 14px; color: var(--muted); line-height: 1.7; }
+  .section ul { padding-left: 18px; margin-top: 8px; display: flex; flex-direction: column; gap: 4px; }
+
+  .highlight { background: #eff6ff; border-left: 3px solid var(--blue); border-radius: 0 8px 8px 0; padding: 12px 16px; margin-top: 12px; }
+  .highlight p { color: #1e40af; font-size: 13px; font-weight: 500; }
+
+  .summary-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 4px; }
+  .summary-item { display: flex; align-items: flex-start; gap: 10px; }
+  .summary-dot { width: 20px; height: 20px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 11px; flex-shrink: 0; margin-top: 1px; }
+  .dot-green { background: #dcfce7; }
+  .dot-blue  { background: #dbeafe; }
+  .summary-text { font-size: 13px; color: var(--muted); line-height: 1.4; }
+
+  .contact-box { background: linear-gradient(135deg, #eff6ff, #f0f9ff); border: 1px solid #bfdbfe; border-radius: 10px; padding: 20px 24px; text-align: center; margin-top: 8px; }
+  .contact-box a { color: var(--blue); font-weight: 600; text-decoration: none; font-size: 15px; }
+  .contact-box a:hover { text-decoration: underline; }
+  .contact-box p { font-size: 13px; color: var(--muted); margin-top: 4px; }
+
+  .updated { text-align: center; color: var(--muted); font-size: 12px; margin-top: 32px; }
+  .tm { text-align: center; color: var(--muted); font-size: 11px; margin-top: 8px; line-height: 1.5; }
+
+  @media (max-width: 520px) {
+    .summary-grid { grid-template-columns: 1fr; }
+    .section { padding: 20px; }
+    .nav a { font-size: 12px; padding: 12px 12px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-logo">
+    <div class="logo-icon">
+      <svg width="22" height="22" viewBox="0 0 17 17" fill="none">
+        <circle cx="8.5" cy="5.5" r="3" stroke="white" stroke-width="1.5"/>
+        <path d="M2 15.5c0-3.038 2.91-5.5 6.5-5.5s6.5 2.462 6.5 5.5" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M11.5 2.5h3M13 1v3" stroke="#ffd700" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <span style="color:white;font-weight:700;font-size:16px;">Profile Exporter for LinkedIn™</span>
+  </div>
+  <h1>Privacy Policy</h1>
+  <p>Transparant over hoe wij omgaan met jouw gegevens</p>
+  <div class="badge">Laatst bijgewerkt: Juli 2024</div>
+</div>
+
+<nav class="nav">
+  <a href="#summary">Samenvatting</a>
+  <a href="#data">Gegevens</a>
+  <a href="#storage">Opslag</a>
+  <a href="#payments">Betalingen</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+  <!-- Summary -->
+  <div class="section" id="summary">
+    <span class="section-icon">📋</span>
+    <h2>Samenvatting in het kort</h2>
+    <p>We verzamelen zo min mogelijk gegevens. Hier is alles wat je moet weten:</p>
+    <div class="summary-grid" style="margin-top:16px;">
+      <div class="summary-item">
+        <div class="summary-dot dot-green">✓</div>
+        <div class="summary-text"><strong>Geen tracking</strong><br>We volgen jouw gedrag niet</div>
+      </div>
+      <div class="summary-item">
+        <div class="summary-dot dot-green">✓</div>
+        <div class="summary-text"><strong>Lokale opslag</strong><br>Data blijft op jouw apparaat</div>
+      </div>
+      <div class="summary-item">
+        <div class="summary-dot dot-green">✓</div>
+        <div class="summary-text"><strong>Geen servers</strong><br>Wij ontvangen geen profieldata</div>
+      </div>
+      <div class="summary-item">
+        <div class="summary-dot dot-blue">ℹ</div>
+        <div class="summary-text"><strong>Alleen betalingen</strong><br>ExtensionPay/Stripe voor Pro</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Welke data -->
+  <div class="section" id="data">
+    <span class="section-icon">🔍</span>
+    <h2>Welke gegevens worden verwerkt?</h2>
+    <p>De extensie leest profieldata van LinkedIn-pagina's die <strong>jij actief bezoekt</strong>. Dit betreft:</p>
+    <ul>
+      <li>Naam van de LinkedIn-gebruiker</li>
+      <li>Functietitel en huidig bedrijf</li>
+      <li>Locatie (stad/land)</li>
+      <li>Aantal verbindingen of volgers</li>
+      <li>Profiel-URL</li>
+    </ul>
+    <div class="highlight">
+      <p>⚠️ Deze gegevens worden <strong>nooit naar onze servers verstuurd</strong>. Ze worden uitsluitend lokaal opgeslagen op jouw computer via de browser-API van Chrome.</p>
+    </div>
+  </div>
+
+  <!-- Opslag -->
+  <div class="section" id="storage">
+    <span class="section-icon">💾</span>
+    <h2>Hoe en waar worden gegevens opgeslagen?</h2>
+    <p>Alle opgehaalde profieldata wordt opgeslagen in <strong>chrome.storage.local</strong> — de lokale opslag van Chrome op jouw eigen apparaat. Dit betekent:</p>
+    <ul>
+      <li>Gegevens verlaten jouw computer nooit</li>
+      <li>Wij hebben geen toegang tot jouw opgeslagen profielen</li>
+      <li>Je kunt de gegevens op elk moment verwijderen via de extensie (prullenbak-icoon)</li>
+      <li>Gegevens worden verwijderd als je de extensie verwijdert</li>
+    </ul>
+
+    <p style="margin-top:14px;">De extensie slaat ook op:</p>
+    <ul>
+      <li>Jouw taalvoorkeur (NL/EN/FR/DE)</li>
+      <li>Geselecteerde exportvelden</li>
+      <li>Dagelijks gebruiksteller (voor de gratis limiet van 3 exports)</li>
+    </ul>
+    <div class="highlight">
+      <p>✅ Al deze voorkeuren worden uitsluitend lokaal bewaard en nooit gedeeld.</p>
+    </div>
+  </div>
+
+  <!-- Betalingen -->
+  <div class="section" id="payments">
+    <span class="section-icon">💳</span>
+    <h2>Betalingen en Pro-account</h2>
+    <p>Betaalverwerking voor de Lifetime Deal (€39,99) wordt volledig afgehandeld door:</p>
+    <ul>
+      <li><strong>ExtensionPay</strong> — <a href="https://extensionpay.com/privacy" target="_blank" style="color:var(--blue);">extensionpay.com/privacy</a></li>
+      <li><strong>Stripe</strong> — <a href="https://stripe.com/privacy" target="_blank" style="color:var(--blue);">stripe.com/privacy</a></li>
+    </ul>
+    <p style="margin-top:10px;">Wij ontvangen geen creditcardgegevens of volledige betaalinformatie. We ontvangen alleen een bevestiging dat de betaling geslaagd is, zodat de Pro-licentie geactiveerd kan worden.</p>
+    <div class="highlight">
+      <p>🔒 Alle betaalgegevens worden versleuteld verwerkt door Stripe, een gecertificeerde PCI-DSS Level 1 betalingsverwerker.</p>
+    </div>
+  </div>
+
+  <!-- Rechten -->
+  <div class="section">
+    <span class="section-icon">⚖️</span>
+    <h2>Jouw rechten (AVG/GDPR)</h2>
+    <p>Omdat wij geen persoonlijke gegevens op onze servers opslaan, zijn de meeste AVG-rechten van toepassing op de data op <strong>jouw eigen apparaat</strong>. Je kunt:</p>
+    <ul>
+      <li>Alle profieldata verwijderen via de prullenbak-knop in de extensie</li>
+      <li>De extensie verwijderen om alle lokale data te wissen</li>
+      <li>Contact opnemen voor vragen over betalingsgegevens (via ExtensionPay/Stripe)</li>
+    </ul>
+  </div>
+
+  <!-- Derde partijen -->
+  <div class="section">
+    <span class="section-icon">🔗</span>
+    <h2>Derde partijen</h2>
+    <p>De extensie communiceert alleen met:</p>
+    <ul>
+      <li><strong>extensionpay.com</strong> — voor betaalstatus verificatie</li>
+      <li><strong>LinkedIn.com</strong> — om profieldata te lezen van pagina's die jij bezoekt</li>
+    </ul>
+    <p style="margin-top:10px;">Er worden geen analytics, advertentie-netwerken of andere derde partijen gebruikt.</p>
+  </div>
+
+  <!-- Contact -->
+  <div class="section" id="contact">
+    <span class="section-icon">✉️</span>
+    <h2>Contact</h2>
+    <p>Heb je vragen over deze privacyverklaring of over je gegevens? Neem contact op:</p>
+    <div class="contact-box">
+      <a href="mailto:frevdb100@gmail.com">frevdb100@gmail.com</a>
+      <p>We reageren normaal binnen 2 werkdagen.</p>
+    </div>
+  </div>
+
+  <p class="updated">Laatste update: Juli 2024 · Profile Exporter for LinkedIn™ v1.0</p>
+  <p class="tm">LinkedIn is een handelsmerk van LinkedIn Corporation.<br>
+  Deze extensie is niet gelieerd aan of goedgekeurd door LinkedIn Corporation.</p>
+
+</div>
+</body>
+</html>
